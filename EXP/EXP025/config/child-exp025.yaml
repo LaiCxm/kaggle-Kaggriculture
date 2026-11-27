@@ -1,0 +1,14 @@
+experiment_name: EXP025
+child_name: child-exp025
+version: V25
+description: "V25 with Turn 0~3 Early Archetype Fingerprinting Probe and Step 1 Zero-Downside Solvency Crusher Attack"
+base_version: V24
+mechanisms:
+  - early_archetype_fingerprinting_probe
+  - step1_zero_downside_solvency_crusher
+  - universal_dynamic_solvency_engine
+  - step0_atomic_wheat_round_trip
+  - clone_horizon_escalation
+target_opponents:
+  - O1_to_O14_full_deck
+anti_regression_baseline: V24

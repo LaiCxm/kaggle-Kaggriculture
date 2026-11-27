@@ -1,0 +1,9 @@
+# EXP024-child024: Universal Dynamic Solvency Engine & Multi-Dimensional Immunization (V24)
+exp: EXP024
+child: child-exp024
+description: "Equips the Universal Dynamic Solvency Engine (Mandatory Labor & Feed Debt forecasting, Pre-purchase Liquidity Guard with 85% Sell Realization, and Dusk Emergency Liquidation Channel) combined with V45 Atomic Step-0 Wheat Round-Trip and V44 Clone Detection & Race Escalation."
+changes:
+  - solvency_engine: "UniversalSolvencyManager with dynamic wage forecasting sum(fib(i)), animal feed deficit protection, and dusk liquidation"
+  - turn0_hedge: "V45 atomic [BUY 70, SELL 70] round trip to eliminate front-running slippage"
+  - race_escalation: "V44 same-turn sale race horizon escalation (8 -> 24)"
+  - adversarial_deck: "O12 (Pump 50), O12b (Pump 80), O13 (Midgame Dump & Feed Shock)"

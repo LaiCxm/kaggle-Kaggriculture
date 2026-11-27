@@ -1,0 +1,7 @@
+# child-exp001: V18.1 Thomas 93.8% Macro Router Enhanced
+macro_router: 6-day public observation state
+weed_repair: True
+terminal_early_drop: True
+terminal_liquidation_sorted: True
+net_margin_vs_v18_0: 575
+win_rate_vs_v18_0: 1.000

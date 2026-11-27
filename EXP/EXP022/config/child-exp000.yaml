@@ -1,0 +1,17 @@
+# EXP022-child000: CARE Gating Fix & V44 Same-Turn Sale Race Escalation (V22 Champion)
+exp: EXP022
+child: child-exp000
+description: "V22 incorporates two audited community innovations on top of the V21.1 chassis: (1) CARE Gating vulnerability repair (only CARE if animal fed_today is True, preventing wasted actions on unfed sheep) and (2) V44 Dynamic Clone Detection & Same-Turn Sale Race Escalation (_race_clone with 4-turn positional match & similarity >= 0.95, escalating sales reservation horizon from 4/8 to 24 turns upon drop-turn competitor sales). Verified with 100% win rate across all sparring opponents and predecessor."
+changes:
+  - care_gating: "Only emit CARE when tile.get('fed_today') is True, eliminating invalid zero-bonus care actions"
+  - race_escalation: "V44 clone detection and 24-turn sales horizon escalation on same-turn drop sales"
+  - opening_preservation: "Preserves the verified V21.1 Step 0 opening [_R42_OPENING = [Buy 5, Buy 10, Sell 15]] after diagnosing that Step 0 modifications cause severe middle-game compound divergence"
+results:
+  vs_predecessor_v21_1: "+2,826.3 margin (6W - 0T - 0L, 100.0% win rate)"
+  vs_o1_adv60: "+2,826.3 margin (6W - 0T - 0L, 100.0% win rate, turned all 6 ties into dominant wins)"
+  vs_o2_advnilo: "+2,841.0 margin (6W - 0T - 0L, 100.0% win rate, margin expanded by +2,826)"
+  vs_o3_tetsutani: "+31,176.7 margin (6W - 0T - 0L, 100.0% win rate, zero regression)"
+  vs_o10_v14_2: "+5,114.3 margin (6W - 0T - 0L, 100.0% win rate, rock solid)"
+  vs_o11_v16: "+29,136.3 margin (6W - 0T - 0L, 100.0% win rate, full dominance preserved)"
+  self_play: "Seed 42 exact 0.0 delta symmetry, 0 errors"
+  overall: "36 Matches, 36 Wins, 0 Ties, 0 Losses (100.0% Clean Sweep across full opponent deck)"

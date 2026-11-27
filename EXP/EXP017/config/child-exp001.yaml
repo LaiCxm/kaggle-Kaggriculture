@@ -1,0 +1,16 @@
+# child-exp001: V17.1 Tape-Mosaic Yarn Specialist Enhanced
+preempt: True
+preempt_distance: 2
+preempt_window: [0, 719]
+preempt_min: 1
+preempt_max: 100
+guard: soft
+sort_sells: quote
+quote_batch: [16, 40]
+tape: "?_ep105018271_seat0.json"
+block_turns: 72
+shed_capacity: 100
+terminal_early_drop: True
+terminal_liquidation_sorted: True
+net_margin_vs_v17_0: 679
+win_rate_vs_v17_0: 0.667

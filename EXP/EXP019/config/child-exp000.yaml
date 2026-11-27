@@ -1,0 +1,16 @@
+# child-exp000: V19 Municef LB 2448 Multi-Animal Chassis
+archetype: "Multi-Animal Goose/Egg/Milk/Wool 7-Layer Reactive Chassis"
+animals: ["GOOSE", "COW", "SHEEP"]
+reactive_layers:
+  hand_align: True
+  weed_repair: True
+  sell_lead: True
+  front_run: True
+  budget_guard: False
+  room_guard: True
+  clamp_sells: True
+  dead_stock: False
+  terminal_liquidation: True
+shed_capacity: 100
+board_size: 10
+turns_per_day: 24

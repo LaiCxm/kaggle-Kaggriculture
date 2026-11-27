@@ -1,0 +1,32 @@
+{
+  "per_opponent": {
+    "pass": {
+      "games": 12,
+      "mean_money": 169557.7,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "errors": 0
+    },
+    "random": {
+      "games": 12,
+      "mean_money": 148156.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "errors": 0
+    },
+    "starter": {
+      "games": 12,
+      "mean_money": 166653.0,
+      "wins": 12,
+      "ties": 0,
+      "losses": 0,
+      "errors": 0
+    }
+  },
+  "total_games": 36,
+  "total_wins": 36,
+  "total_ties": 0,
+  "total_errors": 0
+}

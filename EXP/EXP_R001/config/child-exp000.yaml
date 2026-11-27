@@ -1,0 +1,16 @@
+# EXP_R001: Branch R1 — Chassis-Native Prefix-Coherent Dynamic Routing (PCDR)
+branch: R1
+base_lineage: Clean V24 Parent Baseline
+architecture:
+  - Prefix-Coherent Dynamic Routing (PCDR)
+  - Prefix Equivalence Classes:
+      MILK_PIZZA: [105, 108, 120, 121, 122, 124, 125] (common prefix: 504 steps / Day 21)
+      YARN_WOOL: [109, 126, 127, 128] (common prefix: 288 steps / Day 12)
+      BAKERY_PET: [101, 112, 118, 119] (common prefix: 288 steps / Day 12)
+  - Foundation Livestock Shield (Immune early animal purchase)
+  - Commutative Optimal Shop Routes
+benchmarks:
+  sparring_deck_16_opponents: 96W / 0T / 0L (100.0% Grand Slam)
+  total_net_margin_sparring: +1484452
+  vs_v24_clean_parent_30seeds: 60W / 0T / 0L (+3920.3 avg margin, +235220 net)
+  vs_v28_reigning_champ_30seeds: 9W / 46T / 5L (+5.2 avg margin, +310 net)

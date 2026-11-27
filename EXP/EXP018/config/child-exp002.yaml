@@ -1,0 +1,16 @@
+# child-exp002: V18.2 Thomas 93.8% Macro Router Advance Sales & Anti-Flooding
+macro_router: 6-day public observation state
+weed_repair: True
+dynamic_activation_step: 312
+advance_sales_offsets: [1, 2, 3, 4]
+advance_sales_whitelist_off3plus: [WOOL, MILK, STRAWBERRY, MELON, EGG]
+advance_sales_price_threshold_off3plus: 40
+anti_market_flooding_already_selling_guard: True
+debt_accounting_ledger: state.advanced_by_step
+uncapped_sales_quantity: min(avail, planned)
+terminal_early_drop: True
+terminal_liquidation_sorted: True
+net_margin_vs_v18_0: 4494.3
+win_rate_vs_v18_0: 1.000
+net_margin_vs_v18_1: 4323.7
+win_rate_vs_v18_1: 1.000

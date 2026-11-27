@@ -1,0 +1,13 @@
+# EXP021-child000: Anti-Adversarial Opening & Market Immunization (V21)
+exp: EXP021
+child: child-exp000
+description: "Equips the anti-adversarial Step 1 opening [['BUY_PRODUCT', 'WHEAT', 5], ['BUY_PRODUCT', 'WHEAT', 10], ['SELL', 'WHEAT', 60]] on top of the V16 industrial chassis to neutralize ladder market manipulators and reverse top10 crushing defeats into dominant victories."
+changes:
+  - opening: "_R42_OPENING updated to [Buy 5, Buy 10, Sell 60]"
+  - evaluation: "Dual-seat 42 matches across 7 opponents, 10 matches against 3 core adversaries, and 90 matches across full 9-opponent local pool"
+results:
+  vs_baseline_v16: "+29,136 (6W-0T-0L, 100.0%)"
+  vs_adv_60: "+0 (10W-10T-0L, 100.0% unbeat, 0 losses)"
+  vs_adv_nilo: "+15 (16W-0T-0L, 100.0% winrate)"
+  vs_tetsutani: "+31,248 (16W-0T-0L, 100.0% winrate)"
+  vs_local_pool: "88W-0T-2L (97.8% winrate across 90 matches with random seeds & random seats)"

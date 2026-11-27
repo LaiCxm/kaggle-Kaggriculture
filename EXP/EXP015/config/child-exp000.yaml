@@ -1,0 +1,9 @@
+# EXP015 (V15) Baseline Configuration
+architecture: "EXP-173 Industrial Agro-Control"
+opening_market_sequence: true
+input_control: true
+input_forecast: true
+close_warehouse_hour23: true
+labor_assignment_permutation: true
+shadow_terminal_rescue: true
+target_win_margin: 10000

@@ -1,0 +1,16 @@
+# EXP016-child001: Anti-Adversarial Opening Counter-Attack (V16.1)
+exp: EXP016
+child: child-exp001
+description: "Equips the anti-adversarial Step 1 wheat opening [['BUY_PRODUCT', 'WHEAT', 5], ['BUY_PRODUCT', 'WHEAT', 10], ['SELL', 'WHEAT', 60]] to neutralize ladder market manipulators and inflict top10 crushing defeats on legacy vulnerable bots."
+changes:
+  - opening: "_R42_OPENING updated to [Buy 5, Buy 10, Sell 60]"
+  - evaluation: "Dual-seat 42 matches across 7 opponents (Adv_60, Adv_Nilo, Baseline_V16, Thomas, Boatlee, Prvsiyan, Tetsutani)"
+results:
+  vs_baseline_v16: "+29,136 (6W-0T-0L, 100.0%)"
+  vs_adv_60: "+0 (0W-6T-0L, 100.0% tie/draw, completely neutralized)"
+  vs_adv_nilo: "+15 (6W-0T-0L, 100.0%)"
+  vs_tetsutani: "+31,177 (6W-0T-0L, 100.0%)"
+  vs_boatlee: "+31,945 (6W-0T-0L, 100.0%)"
+  vs_thomas: "+16,087 (6W-0T-0L, 100.0%)"
+  vs_prvsiyan: "+8,067 (6W-0T-0L, 100.0%)"
+  overall_record: "36W-6T-0L (0 losses out of 42 matches)"

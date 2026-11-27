@@ -1,0 +1,21 @@
+# 大文件与本地产物不入库
+/output/
+__pycache__/
+*.pyc
+*.pth
+episode-*.json
+actions.json
+debug_router_output.txt
+.DS_Store
+Thumbs.db
+
+# 本地账号凭据
+.kaggle/
+kaggle.json
+access_token
+.env
+.env.*
+
+scratch/engine_1327/extracted/
+
+scratch/engine_1327/*.whl

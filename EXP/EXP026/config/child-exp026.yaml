@@ -1,0 +1,17 @@
+experiment_name: EXP026
+child_name: child-exp026
+version: V26
+description: "V26 with Global Shop-Conditioned Dynamic Routing Engine & Multi-Branch Macro Policy Forest"
+base_version: V25
+mechanisms:
+  - global_town_shop_sensor_all8
+  - midgame_dynamic_step144_216_288_router
+  - branch_heavy_wool_route12
+  - branch_heavy_dairy_route123
+  - branch_balanced_baseline_route100
+  - early_archetype_fingerprinting_probe
+  - step1_zero_downside_solvency_crusher
+  - universal_dynamic_solvency_engine
+target_opponents:
+  - O1_to_O14_full_deck
+anti_regression_baseline: V25

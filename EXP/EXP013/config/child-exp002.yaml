@@ -1,0 +1,9 @@
+# child-exp002: V13.2 Persistent Suppression + Multi-Turn Terminal Liquidation
+multi_step_lead: 4
+front_run_lookahead: 4
+min_sell_price: 6
+terminal_start_step: 715
+terminal_sort_by_value: true
+persistent_suppress: true
+block_turns: 72
+shed_capacity: 100

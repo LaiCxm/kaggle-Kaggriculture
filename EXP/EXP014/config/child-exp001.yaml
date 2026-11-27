@@ -1,0 +1,6 @@
+# child-exp001: V14.1 Parameter Tuning
+multi_step_lead: 6
+front_run_lookahead: 6
+min_sell_price: 5
+block_turns: 72
+shed_capacity: 100

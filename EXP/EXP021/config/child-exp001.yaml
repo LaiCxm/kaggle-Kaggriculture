@@ -1,0 +1,24 @@
+# V21.1: Small Issues Remediation & Adv15 Self-Closing Wheat Lock
+parent_exp: EXP021
+child_exp: child-exp001
+version: V21.1
+
+settings:
+  hand_align: true
+  weed_repair: true
+  animal_capacity_guard: true
+  sell_lead: true
+  front_run: true
+  budget_guard: true
+  room_guard: true
+  clamp_sells: true
+  dead_stock: true
+  terminal_liquidation: true
+  min_sell_price: 5
+  opening_wheat_buy1: 5
+  opening_wheat_buy2: 10
+  opening_wheat_sell: 15
+
+improvements:
+  - Adv15 self-closing wheat lock: buys 15, sells 15 into Step 1 surge, preserving 10 starting wheat in shed
+  - Animal pasture capacity guard: blocks BUY_ANIMAL when completed pastures/coops have no open capacity, preventing $400 shed trap

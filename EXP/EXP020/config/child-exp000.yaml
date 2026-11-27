@@ -1,0 +1,13 @@
+# child-exp000: V20 Yusuke Hayashi (yhay81) 13-Plan Complete Shop-Pair Router
+archetype: "13-Plan Complete Shop-Pair Router"
+plans_count: 13
+route_step: 144
+final_plan_step: 648
+shed_capacity: 100
+max_orders: 10
+shop_pair_mapping_count: 15
+worker_local_weed_delay: True
+advance_sales_lead: True
+terminal_liquidation: True
+board_size: 10
+turns_per_day: 24

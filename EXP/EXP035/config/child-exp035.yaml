@@ -1,0 +1,16 @@
+# child-exp035.yaml — V233 羊羊计划资格门放宽(参数微调, 结构零改动)
+# 依据(EXP035 v5 测量): 克隆系 d10-19 买羊 $23,000/7局 vs 我方 $15,500,
+#   差额 ≈2.1 羊/局 = V233 触发率 ~73%(WOOL<220 门挡掉低价对局)。
+#   逐天羊毛均价双方相当 → 多羊即多收(产能差非价格差)。
+# 改动: _v233_eligible 的 prices['WOOL']<220 → <190 (其余资格门不动);
+#   预算门(money ≥ 7000+3000)、容量门(shed+incoming ≤ 100)、
+#   6 羊形态、购地、饲喂、雇工全部保持原样。
+# 验证: selftest → 冒烟 → 96 场全池 → 30 种子 H2H vs V28。
+agent: dist/main_v28_1.py
+base: dist/main_v28.py
+changes:
+  - file: dist/main_v28_1.py
+    site: "_v233_eligible"
+    old: "prices['WOOL']<220"
+    new: "prices['WOOL']<190"
+    reason: "提高 V233 触发率 ~73%→~100%, 追平克隆系 2.1 羊/局缺口"

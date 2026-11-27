@@ -1,0 +1,8 @@
+# child-exp002: V14.2 Multi-Turn Sorted Terminal Liquidation + Dynamic Clearing
+multi_step_lead: 6
+front_run_lookahead: 6
+min_sell_price: 5
+terminal_start_step: 715
+terminal_sort_by_value: true
+block_turns: 72
+shed_capacity: 100

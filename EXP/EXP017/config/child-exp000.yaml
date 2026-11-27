@@ -1,0 +1,12 @@
+# child-exp000: V17 Tape-Mosaic Differentiated Strategy Archetype
+preempt: True
+preempt_distance: 2
+preempt_window: [0, 719]
+preempt_min: 1
+preempt_max: 100
+guard: soft
+sort_sells: quote
+quote_batch: [16, 40]
+tape: "?_ep105018271_seat0.json"
+block_turns: 72
+shed_capacity: 100

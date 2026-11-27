@@ -1,0 +1,7 @@
+# child-exp001: V19.1 Municef Multi-Animal Enhanced
+archetype: Multi-Animal Chassis (Goose/Egg + Cow/Milk + Sheep/Wool)
+dead_stock: False
+idle_worker_terminal_drop: True
+terminal_liquidation_sorted: True
+net_margin_vs_v19_0: 16
+win_rate_vs_v19_0: 1.000

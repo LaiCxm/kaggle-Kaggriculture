@@ -1,0 +1,10 @@
+# child-exp000: V18 Thomas Tschinkel 93.8% Win Rate 6-Day Public State Router
+archetype: "6-Day Public State Router"
+macro_slices: 5
+slice_length: 144
+router_branch_turns: [0, 144, 288, 432, 576]
+town_shop_feature: True
+carrot_liquidation_trigger: 54
+shed_capacity: 100
+board_size: 10
+turns_per_day: 24
